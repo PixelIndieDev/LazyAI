@@ -1,7 +1,7 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "com.pixelindiedev.lazy_ai_pixelindiedev.mixin",
+  "package": "com.pixelindiedev.lazyai.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
     "MobPushingMixin",
@@ -9,6 +9,7 @@
     "PlayerListMixin",
     "WorldMixin",
     "entity.AnimalEntityMixin",
+    "entity.LivingEntityDistanceCacheMixin",
     "entity.LivingEntityMixin",
     "entity.VillagerEntityMixin",
     "goals.attack.AttackGoalMixin",
@@ -26,9 +27,9 @@
     "goals.movement.MoveThroughVillageGoalMixin",
     "goals.movement.MoveToTargetPosGoalMixin",
     "goals.movement.SwimGoalMixin",
-    "goals.movement.TemptGoalmixin",
+    "goals.movement.TemptGoalMixin",
     "goals.movement.WanderAroundGoalMixin",
-    "goals.universal.UniversalAngerGoalmixin",
+    "goals.universal.UniversalAngerGoalMixin",
     "integration.EntityAccessor",
     "integration.LivingEntityAccessor",
     "integration.MoveItemsTaskAccessor",
