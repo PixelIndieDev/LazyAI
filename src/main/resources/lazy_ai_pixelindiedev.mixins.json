@@ -4,7 +4,6 @@
   "package": "com.pixelindiedev.lazy_ai_pixelindiedev.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "LookControlMixin",
     "MobPushingMixin",
     "MoveItemsTaskMixin",
     "PlayerListMixin",
