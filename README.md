@@ -16,7 +16,7 @@ Lazy AI dynamically reduces the frequency and precision of mob AI calculations b
 | Minecraft Version | Status |
 | :--- | :--- |
 | **26.4...**| ![Supported](https://img.shields.io/badge/Status-Supported-green?style=flat-square) |
-| **26.3...**| ![Supported](https://img.shields.io/badge/Status-Supported-green?style=flat-square) |
+| **26.3...**| ![Out-of-Support](https://img.shields.io/badge/Status-Out--of--Support-red?style=flat-square) |
 | **26.2...** | ![Out-of-Support](https://img.shields.io/badge/Status-Out--of--Support-red?style=flat-square) |
 | **26.1...** | ![Out-of-Support](https://img.shields.io/badge/Status-Out--of--Support-red?style=flat-square) |
 | **1.21...** | ![Out-of-Support](https://img.shields.io/badge/Status-Out--of--Support-red?style=flat-square) |
