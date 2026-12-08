@@ -17,10 +17,10 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "com.pixelindiedev.lazy_ai_pixelindiedev.Lazy_ai_pixelindiedev"
+      "com.pixelindiedev.lazyai.LazyAiMod"
     ],
     "modmenu": [
-      "com.pixelindiedev.lazy_ai_pixelindiedev.config.integration.ModMenuIntegration"
+      "com.pixelindiedev.lazyai.config.integration.ModMenuIntegration"
     ]
   },
   "mixins": [
@@ -30,8 +30,8 @@
     "modmenu": "*"
   },
   "depends": {
-    "fabricloader": ">=0.19.5",
-    "minecraft": "~26.3",
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">26.3",
     "java": ">=25",
     "fabric-api": "*"
   },
